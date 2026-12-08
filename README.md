@@ -52,9 +52,9 @@ Cada relatório segue a estrutura: o que aconteceu, o que revisei, por quê, ver
 
 ## Estrutura do repositório
 
-- `setup/`: montagem do laboratório
+- `setup/`: montagem do laboratório (em breve)
 - `cases/`: um relatório por técnica
-- `splunk/`: buscas (SPL) usadas
+- `splunk/`: buscas (SPL) usadas (em breve)
 
 ## Autoria e uso de IA
 
