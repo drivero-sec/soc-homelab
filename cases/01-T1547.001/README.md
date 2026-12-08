@@ -93,6 +93,7 @@ A sub-técnica T1547.001 é detectável no Splunk com os filtros adequados. Conh
 - Os eventos 1 do Sysmon mostram os processos lançados, mas não o que é digitado dentro do PowerShell.
 - Num caso real, eu verificaria o arquivo ao qual a chave aponta, por exemplo pelo hash, e investigaria de onde ele veio, por exemplo de um download na internet ou de um e-mail de phishing. Essas origens são hipóteses a verificar, não conclusões.
 - Também verificaria qual usuário foi e se o mesmo ocorreu em outros equipamentos.
+- Os processos `whoami.exe` e `HOSTNAME.EXE` aparecem como filhos do PowerShell. Provavelmente vêm do próprio framework Atomic Red Team, mas ainda não comprovei isso.
 
 ## Melhorias para o próximo caso
 
