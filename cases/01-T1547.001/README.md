@@ -8,7 +8,7 @@ T1547.001 é uma sub-técnica do MITRE ATT&CK relacionada à persistência. Conf
 
 O Atomic Red Team simula ataques com técnicas do MITRE ATT&CK. Com ele, pratico como relacionar uma técnica que apareceria em um alerta de SIEM com a evidência que ela deixa e como identificá-la no Splunk.
 
-![Técnica T1547.001 no MITRE ATT&CK](01-mitre.png)
+![Técnica T1547.001 no MITRE ATT&CK](img/01-mitre.png)
 
 ## Hipótese (antes de executar)
 
@@ -41,7 +41,7 @@ Filtrei os eventos 13 cujo `TargetObject` contém `CurrentVersion` e `Run`, o qu
 index="sysmon" EventID=13 TargetObject="*CurrentVersion*Run*" | table _time Image CommandLine TargetObject Details
 ```
 
-![Eventos 13 na chave Run](02-evento13-run.png)
+![Eventos 13 na chave Run](img/02-evento13-run.png)
 
 A entrada do Edge parece legítima porque foi gravada pelo próprio `msedge.exe`, no caminho de instalação padrão do Edge (`Program Files (x86)\Microsoft\Edge`). Isso não significa que seja inofensiva, mas há indícios de que é legítima.
 
@@ -55,7 +55,7 @@ A busca pelo `ProcessGuid` do `reg.exe` mostra dois eventos do mesmo processo: o
 index="sysmon" ProcessGuid="{cdafc323-1589-6b17-5601-000000000d00}" | table _time Image CommandLine TargetObject Details
 ```
 
-![reg.exe, eventos 1 e 13](03-reg-exe-eventos-1-y-13.png)
+![reg.exe, eventos 1 e 13](img/03-reg-exe-eventos-1-y-13.png)
 
 Isso demonstra que a chave Run foi gravada apontando para `AtomicRedTeam.exe`, que seria executado quando o usuário fizesse login. Os dois eventos têm o mesmo `ProcessGuid`, o que mostra que pertencem ao mesmo processo. Por isso sei que o comando lançado é o mesmo que escreveu a chave, e isso não depende de os eventos estarem próximos no tempo.
 
@@ -67,7 +67,7 @@ Copiei o `ParentProcessGuid` do evento 1 do `reg.exe` e o busquei no campo `Proc
 index="sysmon" ProcessGuid="{cdafc323-1589-6b17-5401-000000000d00}" | table _time Image EventID CommandLine ParentImage
 ```
 
-![cmd.exe e seu pai](04-cmd-exe-y-su-padre.png)
+![cmd.exe e seu pai](img/04-cmd-exe-y-su-padre.png)
 
 O evento 1 do `cmd.exe` mostra a linha de comando `cmd.exe /c REG ADD ...`, que cria a entrada Run para que `AtomicRedTeam.exe` seja executado quando o usuário fizer login. A coluna `ParentImage` mostra que o `cmd.exe` foi lançado pelo PowerShell. Este evento mostra a intenção; a escrita em si só é confirmada na Captura 03 (evento 13).
 
@@ -79,7 +79,7 @@ Como o `ParentProcessGuid` do `cmd.exe` é o `ProcessGuid` do PowerShell, usei e
 index="sysmon" parent_process_guid="{cdafc323-1502-6b17-0a01-000000000d00}" | table _time Image CommandLine ParentImage | sort 0 _time
 ```
 
-![Processos filhos do PowerShell](05-linea-de-tiempo-powershell.png)
+![Processos filhos do PowerShell](img/05-linea-de-tiempo-powershell.png)
 
 ## Veredito
 
