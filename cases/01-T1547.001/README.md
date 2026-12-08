@@ -75,6 +75,8 @@ O evento 1 do `cmd.exe` mostra a linha de comando `cmd.exe /c REG ADD ...`, que 
 
 Como o `ParentProcessGuid` do `cmd.exe` é o `ProcessGuid` do PowerShell, usei esse mesmo valor no campo `ParentProcessGuid`. Isso mostra os processos que o PowerShell lançou diretamente, incluindo o `cmd.exe` com o `REG ADD`. A tabela é ordenada com `sort 0 _time`, do evento mais antigo ao mais recente.
 
+(No meu Splunk, esse campo aparece como `parent_process_guid`; no evento original do Sysmon se chama `ParentProcessGuid`.)
+
 ```
 index="sysmon" parent_process_guid="{cdafc323-1502-6b17-0a01-000000000d00}" | table _time Image CommandLine ParentImage | sort 0 _time
 ```
