@@ -57,7 +57,7 @@ index="sysmon" ProcessGuid="{cdafc323-1589-6b17-5601-000000000d00}" | table _tim
 
 ![reg.exe, eventos 1 e 13](img/03-reg-exe-eventos-1-y-13.png)
 
-Isso demonstra que a chave Run foi gravada apontando para `AtomicRedTeam.exe`, que seria executado quando o usuário fizesse login. Os dois eventos têm o mesmo `ProcessGuid`, o que mostra que pertencem ao mesmo processo. Por isso sei que o comando lançado é o mesmo que escreveu a chave, e isso não depende de os eventos estarem próximos no tempo.
+Isso demonstra que a chave Run foi gravada apontando para `AtomicRedTeam.exe`, que seria executado quando o usuário fizesse login. Os dois eventos têm o mesmo `ProcessGuid`, o que mostra que pertencem ao mesmo processo. Por isso sei que o comando lançado é o mesmo que escreveu a chave.
 
 ### Captura 04: quem lançou o cmd.exe
 
