@@ -48,7 +48,8 @@ Cada relatório segue a estrutura: o que aconteceu, o que revisei, por quê, ver
 | # | Técnica | Status |
 |---|---|---|
 | [01](cases/01-T1547.001/) | T1547.001, Registry Run Keys / Startup Folder | concluído |
-| 02 em diante | T1053.005, T1136.001, T1070.001, T1059.001 | planejados |
+| [02](cases/02-T1053.005/) | T1053.005, Scheduled Task | concluído |
+| 03 em diante | T1136.001, T1070.001, T1059.001 | planejados |
 
 ## Estrutura do repositório
 
@@ -58,7 +59,7 @@ Cada relatório segue a estrutura: o que aconteceu, o que revisei, por quê, ver
 
 ## Autoria e uso de IA
 
-A análise, as hipóteses e as conclusões de cada caso são minhas. O espanhol é minha língua nativa e o português é meu segundo idioma; por isso uso o Claude (IA da Anthropic) para revisar a redação, a ortografia e a clareza dos textos, e também como tutor durante o aprendizado. O Claude não acrescenta fatos: os dados vêm dos eventos do meu próprio laboratório no Splunk.
+A análise, as hipóteses e as conclusões são minhas, e os dados vêm do meu próprio laboratório. Como o espanhol é minha língua nativa, uso o Claude (IA da Anthropic) para traduzir e revisar meus textos e como tutor durante o aprendizado. Ele não acrescenta fatos; eu reviso tudo antes de publicar.
 
 ## Limitações
 
@@ -68,4 +69,4 @@ A análise, as hipóteses e as conclusões de cada caso são minhas. O espanhol 
 
 ## English summary
 
-Hands-on SOC Level 1 study lab. A Windows 11 VM runs Sysmon and the Splunk Universal Forwarder, sending telemetry to a Splunk Enterprise VM. MITRE ATT&CK techniques are simulated with Atomic Red Team and investigated in Splunk. This is a study project, not professional experience. The analysis and conclusions are mine. Portuguese is my second language, so I use Claude to review the wording.
+Hands-on SOC Level 1 study lab. A Windows 11 VM runs Sysmon and the Splunk Universal Forwarder, sending telemetry to a Splunk Enterprise VM. MITRE ATT&CK techniques are simulated with Atomic Red Team and investigated in Splunk. This is a study project, not professional experience. The analysis and conclusions are mine, and the data comes from my own lab. Spanish is my native language, so I use Claude to translate and review my texts and as a tutor while learning. It does not add facts, and I review everything before publishing.
