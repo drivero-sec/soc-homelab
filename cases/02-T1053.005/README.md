@@ -116,7 +116,7 @@ index="sysmon" calc.exe | table _time Image ProcessGuid ParentProcessGuid Comman
 
 **Hipótese:** já é um padrão, então poderiam fazer parte do framework. Não é uma afirmação, mas o padrão dá mais certeza se aparecerem mais evidências no futuro.
 
-**Como testei:** [PREENCHER: se ainda não testou, diga isso.]
+**Como testei:** ainda não testei.
 
 ## Veredito
 
