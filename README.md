@@ -53,7 +53,7 @@ Cada relatório segue a estrutura: o que aconteceu, o que revisei, por quê, ver
 
 ## Estrutura do repositório
 
-- `setup/`: montagem do laboratório (em breve)
+- [`setup/`](setup/README.md): resultado da montagem do laboratório (não é um tutorial)
 - `cases/`: um relatório por técnica
 - `splunk/`: buscas (SPL) usadas
 
