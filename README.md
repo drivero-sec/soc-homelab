@@ -55,7 +55,7 @@ Cada relatório segue a estrutura: o que aconteceu, o que revisei, por quê, ver
 
 - `setup/`: montagem do laboratório (em breve)
 - `cases/`: um relatório por técnica
-- `splunk/`: buscas (SPL) usadas (em breve)
+- `splunk/`: buscas (SPL) usadas
 
 ## Autoria e uso de IA
 
