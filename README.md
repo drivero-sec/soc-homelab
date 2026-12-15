@@ -49,7 +49,8 @@ Cada relatório segue a estrutura: o que aconteceu, o que revisei, por quê, ver
 |---|---|---|
 | [01](cases/01-T1547.001/) | T1547.001, Registry Run Keys / Startup Folder | concluído |
 | [02](cases/02-T1053.005/) | T1053.005, Scheduled Task | concluído |
-| 03 em diante | T1136.001, T1070.001, T1059.001 | planejados |
+| [03](cases/03-T1059.001/) | T1059.001, PowerShell (com T1027.010, Command Obfuscation) | concluído |
+| 04 em diante | T1136.001, T1070.001 | planejados |
 
 ## Estrutura do repositório
 
